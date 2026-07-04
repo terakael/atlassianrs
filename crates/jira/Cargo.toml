@@ -1,0 +1,16 @@
+[package]
+name = "jira"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "jira"
+path = "src/main.rs"
+
+[dependencies]
+atlassian-api = { path = "../atlassian-api" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+clap = { workspace = true }
+dirs = { workspace = true }

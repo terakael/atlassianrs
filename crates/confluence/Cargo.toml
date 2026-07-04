@@ -1,0 +1,18 @@
+[package]
+name = "confluence"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "confluence"
+path = "src/main.rs"
+
+[dependencies]
+atlassian-api = { path = "../atlassian-api" }
+reqwest = { workspace = true }
+quick-xml = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+clap = { workspace = true }
+dirs = { workspace = true }
